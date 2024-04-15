@@ -1,10 +1,10 @@
 ## Task: Generate English uppercase characters from A to Z. After every character, there must be a line feed. Use procedures and loops to optimize the code. Do not use gdb debugger. The executable file will run directly on the terminal. See the output below.
 
-![](https://user-images.githubusercontent.com/11669149/233437846-0d3dd8bb-fbc6-4f78-a6d6-29cf72d1e6a1.png)
+<img src="https://user-images.githubusercontent.com/11669149/233437846-0d3dd8bb-fbc6-4f78-a6d6-29cf72d1e6a1.png" width=25%, height=25%>
 
 **1.) Flowchart**
 
-![](https://drive.google.com/file/d/1J3ky3iz0B6TofKbHEAc8HshShmf9rBtY/view?usp=drive_link)
+<img src="https://github.com/ExamygenMCHS/CISC-211-Activities/assets/70991350/b99a5d46-bd55-47da-b16f-f0dc90a2a37f" width=90%, height=90%>
 
 **2.) What were your challenges in performing the lab (from design to the implementation phases)?**
 
